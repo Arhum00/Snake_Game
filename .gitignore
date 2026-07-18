@@ -1,0 +1,10 @@
+SnakeGame.exe
+
+*.o
+*.obj
+
+.vscode/
+
+build/
+
+*.log
